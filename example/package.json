@@ -1,0 +1,13 @@
+{
+  "name": "example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "aws lambda update-function-code --function-name js24-auth-pokemons --zip-file fileb://Arkiv.zip"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
